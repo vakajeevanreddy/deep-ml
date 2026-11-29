@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:21:03.165Z",
+  "generated_at": "2026-11-29T11:13:14.378Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1813,6 +1813,19 @@
       "last_pushed_at": "2026-11-28T11:21:01.723Z",
       "language": "python",
       "lines": 56
+    },
+    "problem:1717": {
+      "kind": "problem",
+      "id": "1717",
+      "title": "Feature Crosses for Categorical Inputs",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1717",
+      "path": "problems/1717-feature-crosses-for-categorical-inputs",
+      "first_solved_at": "2026-11-29T11:13:13.655Z",
+      "last_pushed_at": "2026-11-29T11:13:13.655Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
