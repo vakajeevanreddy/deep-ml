@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:13:14.378Z",
+  "generated_at": "2026-11-29T12:06:07.192Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1826,6 +1826,19 @@
       "last_pushed_at": "2026-11-29T11:13:13.655Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:2179": {
+      "kind": "problem",
+      "id": "2179",
+      "title": "Smoothed Target Encoding with Out-of-Fold Training Values",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/2179",
+      "path": "problems/2179-smoothed-target-encoding-with-out-of-fold-training-values",
+      "first_solved_at": "2026-11-29T12:06:06.458Z",
+      "last_pushed_at": "2026-11-29T12:06:06.458Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }
