@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**156** solved · 100 problems · 5 labs · 50 math · 1 intuition
+**157** solved · 100 problems · 5 labs · 50 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -183,6 +183,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-01 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
+| [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-02 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 
 ---
 
