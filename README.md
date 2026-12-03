@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**158** solved · 100 problems · 5 labs · 51 math · 2 intuition
+**159** solved · 100 problems · 5 labs · 51 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -184,6 +184,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-01 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
+| [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-03 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-02 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 
 ---

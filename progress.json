@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:10:49.581Z",
+  "generated_at": "2026-12-03T09:49:55.359Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1952,6 +1952,19 @@
       "path": "math/0039-bias-variance-decomposition",
       "first_solved_at": "2026-12-02T10:10:47.823Z",
       "last_pushed_at": "2026-12-02T10:10:47.823Z"
+    },
+    "intuition:both-lights-green": {
+      "kind": "intuition",
+      "id": "both-lights-green",
+      "title": "Both lights green",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/both-lights-green",
+      "path": "intuition/both-lights-green-both-lights-green",
+      "first_solved_at": "2026-12-03T09:49:52.689Z",
+      "last_pushed_at": "2026-12-03T09:49:52.689Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
