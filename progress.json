@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:43:28.224Z",
+  "generated_at": "2026-12-03T10:51:30.188Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2002,6 +2002,19 @@
       "path": "math/0043-model-selection-cv-aic-and-bic",
       "first_solved_at": "2026-12-03T10:43:25.755Z",
       "last_pushed_at": "2026-12-03T10:43:25.755Z"
+    },
+    "intuition:which-sum-comes-up-most": {
+      "kind": "intuition",
+      "id": "which-sum-comes-up-most",
+      "title": "Which sum comes up most?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/which-sum-comes-up-most",
+      "path": "intuition/which-sum-comes-up-most-which-sum-comes-up-most",
+      "first_solved_at": "2026-12-03T10:51:27.944Z",
+      "last_pushed_at": "2026-12-03T10:51:27.944Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
