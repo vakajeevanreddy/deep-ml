@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**160** solved · 100 problems · 5 labs · 51 math · 4 intuition
+**161** solved · 100 problems · 5 labs · 51 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -187,6 +187,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-03 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-03 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-02 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
+| [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-03 | [solution](intuition/switch-or-stay-switch-or-stay) |
 
 ---
 
