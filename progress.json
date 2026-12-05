@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:16:45.074Z",
+  "generated_at": "2026-12-05T10:32:29.168Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2026,6 +2026,19 @@
       "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
       "first_solved_at": "2026-12-05T10:16:43.558Z",
       "last_pushed_at": "2026-12-05T10:16:43.558Z"
+    },
+    "problem:139": {
+      "kind": "problem",
+      "id": "139",
+      "title": "Elastic Net Regression via Gradient Descent",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/139",
+      "path": "problems/0139-elastic-net-regression-via-gradient-descent",
+      "first_solved_at": "2026-12-05T10:32:27.602Z",
+      "last_pushed_at": "2026-12-05T10:32:27.602Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
