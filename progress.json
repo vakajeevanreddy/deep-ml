@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:32:29.168Z",
+  "generated_at": "2026-12-06T06:09:36.476Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2039,6 +2039,19 @@
       "last_pushed_at": "2026-12-05T10:32:27.602Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:804": {
+      "kind": "problem",
+      "id": "804",
+      "title": "Bias-Variance Decomposition from Bootstrap",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/804",
+      "path": "problems/0804-bias-variance-decomposition-from-bootstrap",
+      "first_solved_at": "2026-12-06T06:09:34.639Z",
+      "last_pushed_at": "2026-12-06T06:09:34.639Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
