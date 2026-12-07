@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**167** solved · 103 problems · 5 labs · 53 math · 6 intuition
+**168** solved · 103 problems · 6 labs · 53 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -125,6 +125,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-10-23 | [solution](labs/0018-train-a-linear-regression-model) |
 | [Honest Error Bars From 200 Houses](https://www.deep-ml.com/labs/b1231da6-8bc2-43d4-97c1-2b0bc1cd15bf) | medium | 2026-11-18 | [solution](labs/b1231da6-8bc2-43d4-97c1-2b0bc1cd15bf-honest-error-bars-from-200-houses) |
 | [Numpy: Design Your Own Dimensionality Reduction](https://www.deep-ml.com/labs/14) | medium | 2026-10-27 | [solution](labs/0014-numpy-design-your-own-dimensionality-reduction) |
+| [Recover the Sparse Signal](https://www.deep-ml.com/labs/436dd6c5-4f42-4b18-a955-6b0ac91af13f) | hard | 2026-12-07 | [solution](labs/436dd6c5-4f42-4b18-a955-6b0ac91af13f-recover-the-sparse-signal) |
 
 ## Math
 

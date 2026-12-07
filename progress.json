@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:00:27.534Z",
+  "generated_at": "2026-12-07T08:18:02.244Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2065,6 +2065,19 @@
       "last_pushed_at": "2026-12-07T07:00:23.975Z",
       "language": "python",
       "lines": 25
+    },
+    "lab:436dd6c5-4f42-4b18-a955-6b0ac91af13f": {
+      "kind": "lab",
+      "id": "436dd6c5-4f42-4b18-a955-6b0ac91af13f",
+      "title": "Recover the Sparse Signal",
+      "difficulty": "hard",
+      "category": "Regression",
+      "url": "https://www.deep-ml.com/labs/436dd6c5-4f42-4b18-a955-6b0ac91af13f",
+      "path": "labs/436dd6c5-4f42-4b18-a955-6b0ac91af13f-recover-the-sparse-signal",
+      "first_solved_at": "2026-12-07T08:17:59.427Z",
+      "last_pushed_at": "2026-12-07T08:17:59.427Z",
+      "language": "python",
+      "lines": 78
     }
   }
 }
