@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:36:15.999Z",
+  "generated_at": "2026-12-12T04:47:11.561Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2104,6 +2104,19 @@
       "last_pushed_at": "2026-12-12T04:36:12.012Z",
       "language": "python",
       "lines": 32
+    },
+    "intuition:how-sure": {
+      "kind": "intuition",
+      "id": "how-sure",
+      "title": "How sure is the average?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-sure",
+      "path": "intuition/how-sure-how-sure-is-the-average",
+      "first_solved_at": "2026-12-12T04:47:07.558Z",
+      "last_pushed_at": "2026-12-12T04:47:07.558Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
