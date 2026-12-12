@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**168** solved · 103 problems · 6 labs · 53 math · 6 intuition
+**169** solved · 103 problems · 6 labs · 53 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -191,6 +191,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-01 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-03 | [solution](intuition/both-lights-green-both-lights-green) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-12 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-03 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-02 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-03 | [solution](intuition/switch-or-stay-switch-or-stay) |
