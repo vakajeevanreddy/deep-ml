@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**176** solved · 103 problems · 6 labs · 54 math · 13 intuition
+**177** solved · 103 problems · 6 labs · 55 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -158,6 +158,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-10-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Least Absolute Deviations as a Linear Program](https://www.deep-ml.com/math-problems/456) | medium | 2026-11-14 | [solution](math/0456-least-absolute-deviations-as-a-linear-program) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-09-29 | [solution](math/0034-least-squares-and-the-normal-equations) |
+| [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-14 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
 | [Log-Likelihood Gradients](https://www.deep-ml.com/math-problems/38) | medium | 2026-10-13 | [solution](math/0038-log-likelihood-gradients) |
 | [Matrix Calculus Identities](https://www.deep-ml.com/math-problems/35) | medium | 2026-09-30 | [solution](math/0035-matrix-calculus-identities) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-09-23 | [solution](math/0010-matrix-multiplication) |
