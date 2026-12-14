@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:54:35.364Z",
+  "generated_at": "2026-12-14T11:57:09.762Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2191,6 +2191,17 @@
       "path": "math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise",
       "first_solved_at": "2026-12-14T10:54:29.320Z",
       "last_pushed_at": "2026-12-14T10:54:29.320Z"
+    },
+    "math:76": {
+      "kind": "math",
+      "id": "76",
+      "title": "RSE, $R^2$, and the F-Statistic for Overall Significance",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/76",
+      "path": "math/0076-rse-r-2-and-the-f-statistic-for-overall-significance",
+      "first_solved_at": "2026-12-14T11:57:03.529Z",
+      "last_pushed_at": "2026-12-14T11:57:03.529Z"
     }
   }
 }
