@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:34:45.392Z",
+  "generated_at": "2026-12-15T07:38:57.424Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2228,6 +2228,19 @@
       "last_pushed_at": "2026-12-15T06:34:38.230Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:1360": {
+      "kind": "problem",
+      "id": "1360",
+      "title": "Coefficient Standard Errors, t-Statistics and p-Values",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1360",
+      "path": "problems/1360-coefficient-standard-errors-t-statistics-and-p-values",
+      "first_solved_at": "2026-12-15T07:38:50.783Z",
+      "last_pushed_at": "2026-12-15T07:38:50.783Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }

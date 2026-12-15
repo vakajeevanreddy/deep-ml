@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**180** solved · 104 problems · 6 labs · 56 math · 14 intuition
+**181** solved · 105 problems · 6 labs · 56 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -113,6 +113,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Truncated SVD Rank-r Approximation of Weight Updates](https://www.deep-ml.com/problems/872) | medium | 2026-10-24 | [solution](problems/0872-truncated-svd-rank-r-approximation-of-weight-updates) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-11-10 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
 | [Automatic Relevance Determination by Evidence Maximization](https://www.deep-ml.com/problems/1821) | hard | 2026-11-18 | [solution](problems/1821-automatic-relevance-determination-by-evidence-maximization) |
+| [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-15 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Implement the Conjugate Gradient Method for Solving Linear Systems](https://www.deep-ml.com/problems/63) | hard | 2026-10-22 | [solution](problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-10-10 | [solution](problems/0201-qr-decomposition) |
 | [SVD of a 2x2 Matrix](https://www.deep-ml.com/problems/28) | hard | 2026-10-23 | [solution](problems/0028-svd-of-a-2x2-matrix) |
