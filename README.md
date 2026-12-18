@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**181** solved · 105 problems · 6 labs · 56 math · 14 intuition
+**182** solved · 105 problems · 7 labs · 56 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -128,6 +128,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Honest Error Bars From 200 Houses](https://www.deep-ml.com/labs/b1231da6-8bc2-43d4-97c1-2b0bc1cd15bf) | medium | 2026-11-18 | [solution](labs/b1231da6-8bc2-43d4-97c1-2b0bc1cd15bf-honest-error-bars-from-200-houses) |
 | [Numpy: Design Your Own Dimensionality Reduction](https://www.deep-ml.com/labs/14) | medium | 2026-10-27 | [solution](labs/0014-numpy-design-your-own-dimensionality-reduction) |
 | [Recover the Sparse Signal](https://www.deep-ml.com/labs/436dd6c5-4f42-4b18-a955-6b0ac91af13f) | hard | 2026-12-07 | [solution](labs/436dd6c5-4f42-4b18-a955-6b0ac91af13f-recover-the-sparse-signal) |
+| [Sharpest Honest Regressor: Lowest Gaussian NLL with Input-Dependent Noise](https://www.deep-ml.com/labs/60e60050-0186-4505-ae1f-d989d39b4faf) | hard | 2026-12-18 | [solution](labs/60e60050-0186-4505-ae1f-d989d39b4faf-sharpest-honest-regressor-lowest-gaussian-nll-with-input-dependent-noise) |
 
 ## Math
 

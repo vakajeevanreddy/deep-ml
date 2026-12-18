@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:38:57.424Z",
+  "generated_at": "2026-12-18T07:31:49.721Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2241,6 +2241,19 @@
       "last_pushed_at": "2026-12-15T07:38:50.783Z",
       "language": "python",
       "lines": 42
+    },
+    "lab:60e60050-0186-4505-ae1f-d989d39b4faf": {
+      "kind": "lab",
+      "id": "60e60050-0186-4505-ae1f-d989d39b4faf",
+      "title": "Sharpest Honest Regressor: Lowest Gaussian NLL with Input-Dependent Noise",
+      "difficulty": "hard",
+      "category": "Regression",
+      "url": "https://www.deep-ml.com/labs/60e60050-0186-4505-ae1f-d989d39b4faf",
+      "path": "labs/60e60050-0186-4505-ae1f-d989d39b4faf-sharpest-honest-regressor-lowest-gaussian-nll-with-input-dependent-noise",
+      "first_solved_at": "2026-12-18T07:31:48.994Z",
+      "last_pushed_at": "2026-12-18T07:31:48.994Z",
+      "language": "python",
+      "lines": 166
     }
   }
 }
