@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**182** solved · 105 problems · 7 labs · 56 math · 14 intuition
+**183** solved · 105 problems · 7 labs · 56 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -205,6 +205,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-03 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-02 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-03 | [solution](intuition/switch-or-stay-switch-or-stay) |
+| [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-19 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-12 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-12 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-03 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
