@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:55:30.055Z",
+  "generated_at": "2026-12-19T05:23:43.023Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2267,6 +2267,19 @@
       "last_pushed_at": "2026-12-19T04:55:28.496Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:better-in-every-hospital": {
+      "kind": "intuition",
+      "id": "better-in-every-hospital",
+      "title": "Better in every hospital",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/better-in-every-hospital",
+      "path": "intuition/better-in-every-hospital-better-in-every-hospital",
+      "first_solved_at": "2026-12-19T05:23:38.781Z",
+      "last_pushed_at": "2026-12-19T05:23:38.781Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**183** solved · 105 problems · 7 labs · 56 math · 15 intuition
+**184** solved · 105 problems · 7 labs · 56 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -195,6 +195,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Better in every hospital](https://www.deep-ml.com/intuition/better-in-every-hospital) | easy | 2026-12-19 | [solution](intuition/better-in-every-hospital-better-in-every-hospital) |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-01 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-03 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-12 | [solution](intuition/move-together-do-they-move-together) |
