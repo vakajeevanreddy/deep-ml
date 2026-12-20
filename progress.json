@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:51:37.599Z",
+  "generated_at": "2026-12-20T10:17:51.071Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2315,6 +2315,17 @@
       "path": "math/0083-type-i-and-type-ii-error-power-and-the-uniform-null",
       "first_solved_at": "2026-12-20T07:51:35.753Z",
       "last_pushed_at": "2026-12-20T07:51:35.753Z"
+    },
+    "math:73": {
+      "kind": "math",
+      "id": "73",
+      "title": "Standard Error and the Sampling Distribution of an Estimator",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/73",
+      "path": "math/0073-standard-error-and-the-sampling-distribution-of-an-estimator",
+      "first_solved_at": "2026-12-20T10:17:49.583Z",
+      "last_pushed_at": "2026-12-20T10:17:49.583Z"
     }
   }
 }
