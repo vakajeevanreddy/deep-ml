@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:42:42.382Z",
+  "generated_at": "2026-12-20T06:45:14.145Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2293,6 +2293,17 @@
       "last_pushed_at": "2026-12-19T05:42:40.989Z",
       "language": "python",
       "lines": 12
+    },
+    "math:27": {
+      "kind": "math",
+      "id": "27",
+      "title": "Statistical Inference",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/27",
+      "path": "math/0027-statistical-inference",
+      "first_solved_at": "2026-12-20T06:45:11.917Z",
+      "last_pushed_at": "2026-12-20T06:45:11.917Z"
     }
   }
 }
